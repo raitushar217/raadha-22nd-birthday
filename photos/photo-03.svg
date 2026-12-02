@@ -1,0 +1,15 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300' width='300' height='300'>
+  <rect width='300' height='300' rx='18' fill='#25205C'/>
+  <circle cx='40' cy='40' r='4' fill='#FFF3C4' opacity='0.6'/>
+  <circle cx='260' cy='50' r='5' fill='#5DB8F0' opacity='0.7'/>
+  <circle cx='45' cy='255' r='5' fill='#ED93B1' opacity='0.7'/>
+  <circle cx='255' cy='255' r='4' fill='#FFF3C4' opacity='0.6'/>
+  
+      <path d='M110 165 Q105 205 135 245' stroke='#FFF3C4' stroke-width='3' fill='none' stroke-linecap='round'/>
+      <path d='M190 155 Q195 205 165 245' stroke='#FFF3C4' stroke-width='3' fill='none' stroke-linecap='round'/>
+      <path d='M150 135 Q150 195 150 245' stroke='#FFF3C4' stroke-width='3' fill='none' stroke-linecap='round'/>
+      <ellipse cx='108' cy='125' rx='34' ry='42' fill='#ED93B1' stroke='#FFF3C4' stroke-width='4'/>
+      <ellipse cx='192' cy='115' rx='34' ry='42' fill='#5DB8F0' stroke='#FFF3C4' stroke-width='4'/>
+      <ellipse cx='150' cy='95' rx='36' ry='44' fill='#FFD66B' stroke='#FFF3C4' stroke-width='4'/>
+    
+</svg>

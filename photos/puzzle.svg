@@ -1,0 +1,46 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' width='600' height='600'>
+  <defs>
+    <linearGradient id='sky' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#1E1B4B'/>
+      <stop offset='50%' stop-color='#2E2773'/>
+      <stop offset='100%' stop-color='#3C3489'/>
+    </linearGradient>
+  </defs>
+  <rect width='600' height='600' fill='url(#sky)'/>
+  <!-- Top-left: Crescent Moon -->
+  <path d='M115 55 A55 55 0 1 0 155 150 A44 44 0 1 1 115 55 Z' fill='#FFD66B' stroke='#FFF3C4' stroke-width='5'/>
+  <!-- Top-center: Bunting -->
+  <path d='M190 50 Q300 95 410 50' stroke='#FFF3C4' stroke-width='5' fill='none'/>
+  <polygon points='215,62 255,70 232,115' fill='#ED93B1'/>
+  <polygon points='280,72 320,72 300,120' fill='#5DB8F0'/>
+  <polygon points='345,70 385,62 368,115' fill='#FF9F4A'/>
+  <!-- Top-right: Big Star & Sparkles -->
+  <path d='M500 52 L515 95 L560 95 L524 122 L538 166 L500 140 L462 166 L476 122 L440 95 L485 95 Z' fill='#FFD66B' stroke='#FFF3C4' stroke-width='4'/>
+  <!-- Middle-left: Pink Balloon -->
+  <ellipse cx='95' cy='275' rx='48' ry='60' fill='#ED93B1' stroke='#FFF3C4' stroke-width='5'/>
+  <path d='M95 335 Q85 375 105 410' stroke='#FFF3C4' stroke-width='4' fill='none'/>
+  <!-- Middle-center: Giant 22 Badge -->
+  <circle cx='300' cy='280' r='95' fill='#3C3489' stroke='#FFD66B' stroke-width='8'/>
+  <text x='300' y='308' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='96' fill='#FFF3C4'>22</text>
+  <!-- Middle-right: Blue Balloon -->
+  <ellipse cx='505' cy='275' rx='48' ry='60' fill='#5DB8F0' stroke='#FFF3C4' stroke-width='5'/>
+  <path d='M505 335 Q515 375 495 410' stroke='#FFF3C4' stroke-width='4' fill='none'/>
+  <!-- Bottom-left: Wrapped Gift -->
+  <rect x='45' y='445' width='110' height='105' rx='14' fill='#AFA9EC' stroke='#FFF3C4' stroke-width='5'/>
+  <rect x='90' y='445' width='20' height='105' fill='#FFD66B'/>
+  <rect x='45' y='488' width='110' height='20' fill='#FFD66B'/>
+  <!-- Bottom-center: Birthday Cake -->
+  <rect x='220' y='440' width='160' height='110' rx='18' fill='#FF9F4A' stroke='#FFF3C4' stroke-width='5'/>
+  <path d='M220 465 Q246 490 272 465 Q300 490 328 465 Q354 490 380 465 L380 440 L220 440 Z' fill='#FFF3C4'/>
+  <rect x='290' y='395' width='20' height='45' rx='5' fill='#ED93B1'/>
+  <path d='M300 368 Q312 384 300 394 Q288 384 300 368 Z' fill='#FFD66B'/>
+  <!-- Bottom-right: Party Cupcake & Confetti -->
+  <path d='M455 485 L470 550 L540 550 L555 485 Z' fill='#ED93B1' stroke='#FFF3C4' stroke-width='5'/>
+  <path d='M442 485 Q442 440 480 438 Q505 405 535 438 Q568 442 568 485 Z' fill='#5DB8F0' stroke='#FFF3C4' stroke-width='5'/>
+  <circle cx='505' cy='418' r='12' fill='#FFD66B'/>
+  <!-- Scattered sprinkles -->
+  <rect x='175' y='190' width='28' height='10' rx='5' transform='rotate(25 175 190)' fill='#FF9F4A'/>
+  <rect x='410' y='185' width='28' height='10' rx='5' transform='rotate(-30 410 185)' fill='#ED93B1'/>
+  <rect x='170' y='395' width='28' height='10' rx='5' transform='rotate(-15 170 395)' fill='#5DB8F0'/>
+  <rect x='405' y='390' width='28' height='10' rx='5' transform='rotate(35 405 390)' fill='#FFD66B'/>
+</svg>

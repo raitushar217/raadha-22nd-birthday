@@ -1,0 +1,15 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 300' width='300' height='300'>
+  <rect width='300' height='300' rx='18' fill='#2D246B'/>
+  <circle cx='40' cy='40' r='4' fill='#FFF3C4' opacity='0.6'/>
+  <circle cx='260' cy='50' r='5' fill='#FF9F4A' opacity='0.7'/>
+  <circle cx='45' cy='255' r='5' fill='#FFD66B' opacity='0.7'/>
+  <circle cx='255' cy='255' r='4' fill='#FFF3C4' opacity='0.6'/>
+  
+      <path d='M95 165 L112 230 Q150 242 188 230 L205 165 Z' fill='#FF9F4A' stroke='#FFF3C4' stroke-width='4' stroke-linejoin='round'/>
+      <path d='M82 165 Q78 125 118 120 Q135 88 165 105 Q215 110 218 165 Q150 182 82 165 Z' fill='#ED93B1' stroke='#FFF3C4' stroke-width='4' stroke-linejoin='round'/>
+      <circle cx='150' cy='90' r='13' fill='#FFD66B'/>
+      <rect x='120' y='138' width='12' height='5' rx='2.5' transform='rotate(-20 120 138)' fill='#5DB8F0'/>
+      <rect x='165' y='132' width='12' height='5' rx='2.5' transform='rotate(25 165 132)' fill='#FFD66B'/>
+      <rect x='145' y='148' width='12' height='5' rx='2.5' transform='rotate(10 145 148)' fill='#AFA9EC'/>
+    
+</svg>
