@@ -927,6 +927,7 @@
         btn.setAttribute("aria-label", `Light candle ${i + 1}`);
         btn.setAttribute("aria-pressed", "false");
         btn.innerHTML = `
+          <span class="candle-smoke" aria-hidden="true"></span>
           <span class="candle-flame" aria-hidden="true"></span>
           <span class="candle-wick" aria-hidden="true"></span>
           <span class="candle-stick" aria-hidden="true"></span>
@@ -999,11 +1000,25 @@
       this.blownOut = true;
       this.stopMic();
       Sound.blow();
-      document.querySelectorAll(".candle-btn").forEach((b) => b.classList.remove("lit"));
       document.getElementById("cake-blow-controls").classList.add("hidden");
-      document.getElementById("cake-finale-banner").classList.remove("hidden");
-      setTimeout(() => Sound.fanfare(), 250);
-      FX.launchFireworks(6);
+
+      const candles = document.querySelectorAll(".candle-btn");
+      candles.forEach((b, idx) => {
+        setTimeout(() => {
+          b.classList.add("blowing-out");
+          setTimeout(() => {
+            b.classList.remove("lit", "blowing-out");
+            b.classList.add("blown");
+          }, 420);
+        }, idx * 80);
+      });
+
+      const totalDelay = candles.length * 80 + 480;
+      setTimeout(() => {
+        document.getElementById("cake-finale-banner").classList.remove("hidden");
+        Sound.fanfare();
+        FX.launchFireworks(6);
+      }, totalDelay);
     },
 
     reset() {

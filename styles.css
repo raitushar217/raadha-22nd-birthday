@@ -220,11 +220,11 @@ body {
 /* Continuous Drifting Polaroid Photos */
 .polaroid {
   position: absolute;
-  width: clamp(220px, 34vw, 340px);
-  padding: 12px 12px 36px;
+  width: clamp(145px, 22vw, 220px);
+  padding: 9px 9px 26px;
   background: rgba(255, 248, 232, 0.94);
-  border-radius: 12px;
-  box-shadow: 0 16px 42px rgba(10, 8, 30, 0.55);
+  border-radius: 10px;
+  box-shadow: 0 12px 34px rgba(10, 8, 30, 0.5);
   opacity: 0;
   will-change: transform, opacity;
   animation: polaroidFloat var(--p-dur, 18s) ease-in-out infinite;
@@ -241,9 +241,9 @@ body {
 }
 
 .polaroid-cap {
-  margin-top: 8px;
+  margin-top: 6px;
   font-family: var(--font-display);
-  font-size: 1.05rem;
+  font-size: 0.96rem;
   line-height: 1.1;
   color: var(--bg-base);
   text-align: center;
@@ -824,6 +824,37 @@ body {
   opacity: 1;
   transform: scale(1);
   animation: flicker 0.55s ease-in-out infinite alternate;
+}
+
+.candle-btn.blowing-out .candle-flame {
+  animation: flameBlowOut 0.48s ease-out forwards;
+}
+
+.candle-smoke {
+  position: absolute;
+  top: -8px;
+  width: 10px;
+  height: 18px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 243, 196, 0.75) 0%, rgba(175, 169, 236, 0.35) 55%, transparent 80%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.candle-btn.blown .candle-smoke {
+  animation: smokeRise 1.15s ease-out forwards;
+}
+
+@keyframes flameBlowOut {
+  0% { opacity: 1; transform: scale(1) skewX(0deg); }
+  40% { opacity: 0.9; transform: scale(0.85, 1.15) skewX(24deg) translateX(6px); }
+  100% { opacity: 0; transform: scale(0.15) skewX(35deg) translateX(12px); }
+}
+
+@keyframes smokeRise {
+  0% { opacity: 0; transform: translateY(8px) scale(0.6); }
+  25% { opacity: 0.75; transform: translateY(-6px) scale(1); }
+  100% { opacity: 0; transform: translateY(-34px) translateX(8px) scale(1.65); }
 }
 
 @keyframes flicker {
