@@ -752,7 +752,7 @@ body {
 .cake-graphic {
   position: relative;
   width: min(84vw, 320px);
-  padding-top: 66px;
+  padding-top: 130px;
 }
 
 .cake-svg {
@@ -763,21 +763,21 @@ body {
 
 .cake-topper {
   position: absolute;
-  top: 14px;
+  top: 0;
   left: 50%;
   transform: translateX(-50%);
   z-index: 5;
   font-family: var(--font-display);
-  font-size: 2.75rem;
+  font-size: clamp(4.2rem, 14vw, 5.5rem);
   line-height: 1;
   color: var(--gold);
-  text-shadow: 0 3px 14px rgba(255, 214, 107, 0.6);
+  text-shadow: 0 4px 18px rgba(255, 214, 107, 0.65);
   pointer-events: none;
 }
 
 .candles-row {
   position: absolute;
-  top: 10px;
+  top: 72px;
   left: 50%;
   transform: translateX(-50%);
   width: 62%;
