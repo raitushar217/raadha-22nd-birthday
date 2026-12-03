@@ -310,21 +310,33 @@
   function buildPolaroids() {
     const layer = document.getElementById("photo-layer");
     const photos = CFG.photos || [];
-    // Place polaroids around outer edges so center stage card stays crisp
-    const slots = [
-      { left: "3%", top: "14%", rot: -8 },
-      { left: "82%", top: "16%", rot: 7 },
-      { left: "5%", top: "56%", rot: 6 },
-      { left: "84%", top: "58%", rot: -7 },
-      { left: "14%", top: "78%", rot: -5 },
-      { left: "74%", top: "76%", rot: 8 },
-      { left: "10%", top: "34%", rot: 5 },
-      { left: "80%", top: "36%", rot: -6 },
-      { left: "44%", top: "82%", rot: 4 },
-      { left: "42%", top: "10%", rot: -4 }
-    ];
+    const isMobile = window.innerWidth < 768;
 
-    photos.slice(0, 10).forEach((photo, idx) => {
+    // Desktop slots (unchanged) vs balanced mobile slots (never clipped off-screen)
+    const slots = isMobile
+      ? [
+          { left: "4%", top: "14%", rot: -6 },
+          { left: "60%", top: "16%", rot: 6 },
+          { left: "5%", top: "48%", rot: 5 },
+          { left: "58%", top: "50%", rot: -6 },
+          { left: "6%", top: "76%", rot: -5 },
+          { left: "58%", top: "76%", rot: 6 }
+        ]
+      : [
+          { left: "3%", top: "14%", rot: -8 },
+          { left: "82%", top: "16%", rot: 7 },
+          { left: "5%", top: "56%", rot: 6 },
+          { left: "84%", top: "58%", rot: -7 },
+          { left: "14%", top: "78%", rot: -5 },
+          { left: "74%", top: "76%", rot: 8 },
+          { left: "10%", top: "34%", rot: 5 },
+          { left: "80%", top: "36%", rot: -6 },
+          { left: "44%", top: "82%", rot: 4 },
+          { left: "42%", top: "10%", rot: -4 }
+        ];
+
+    const list = isMobile ? photos.slice(0, 6) : photos.slice(0, 10);
+    list.forEach((photo, idx) => {
       const slot = slots[idx % slots.length];
       const frame = document.createElement("div");
       frame.className = "polaroid";
@@ -333,12 +345,12 @@
       frame.style.setProperty("--p-rot", `${slot.rot}deg`);
       frame.style.setProperty("--p-dur", `${16 + (idx % 4) * 3}s`);
       frame.style.setProperty("--p-delay", `${idx * 2.1}s`);
-      frame.style.setProperty("--p-dx", `${(idx % 2 === 0 ? 1 : -1) * 14}px`);
+      frame.style.setProperty("--p-dx", `${(idx % 2 === 0 ? 1 : -1) * (isMobile ? 8 : 14)}px`);
 
       const img = document.createElement("img");
       img.src = photo.src;
       img.alt = photo.alt || "";
-      img.loading = "lazy";
+      img.loading = isMobile ? "eager" : "lazy";
       img.decoding = "async";
 
       const cap = document.createElement("div");

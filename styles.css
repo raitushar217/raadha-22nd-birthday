@@ -1199,6 +1199,68 @@ body {
 /* ============================================================
    RESPONSIVE & REDUCED MOTION
    ============================================================ */
+@media (max-width: 767px) {
+  .stage-container {
+    padding-top: calc(108px + var(--safe-top));
+  }
+
+  .easter-moon {
+    top: calc(82px + var(--safe-top));
+    right: max(10px, var(--safe-right));
+  }
+
+  .easter-moon svg {
+    width: 52px;
+    height: 52px;
+  }
+
+  .wish-jar-arrow {
+    top: calc(100% - 2px);
+    right: 6px;
+  }
+
+  .wish-jar-arrow svg {
+    width: 54px;
+    height: 42px;
+  }
+
+  .wish-jar-arrow-text {
+    font-size: 0.98rem;
+  }
+
+  .polaroid {
+    width: 112px;
+    padding: 6px 6px 18px;
+    will-change: auto;
+    animation-name: polaroidFloatMobile;
+  }
+
+  .polaroid-cap {
+    font-size: 0.78rem;
+  }
+}
+
+@keyframes polaroidFloatMobile {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) rotate(var(--p-rot, -5deg)) scale(0.92);
+  }
+  25% {
+    opacity: 0.42;
+  }
+  50% {
+    opacity: 0.48;
+    transform: translate3d(var(--p-dx, 8px), -14px, 0) rotate(calc(var(--p-rot, -5deg) * -0.6)) scale(1);
+  }
+  75% {
+    opacity: 0.42;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(0, -36px, 0) rotate(var(--p-rot, -5deg)) scale(0.92);
+  }
+}
+
 @media (max-width: 480px) {
   .hud-btn-label {
     display: none;
