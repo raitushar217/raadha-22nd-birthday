@@ -343,8 +343,8 @@
       frame.style.left = slot.left;
       frame.style.top = slot.top;
       frame.style.setProperty("--p-rot", `${slot.rot}deg`);
-      frame.style.setProperty("--p-dur", `${16 + (idx % 4) * 3}s`);
-      frame.style.setProperty("--p-delay", `${idx * 2.1}s`);
+      frame.style.setProperty("--p-dur", `${isMobile ? 10 + (idx % 3) * 2 : 16 + (idx % 4) * 3}s`);
+      frame.style.setProperty("--p-delay", `${isMobile ? -idx * 2.2 : idx * 2.1}s`);
       frame.style.setProperty("--p-dx", `${(idx % 2 === 0 ? 1 : -1) * (isMobile ? 8 : 14)}px`);
 
       const img = document.createElement("img");
