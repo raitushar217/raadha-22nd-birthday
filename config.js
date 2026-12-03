@@ -99,7 +99,7 @@ window.BIRTHDAY_CONFIG = {
         "Happy 22nd birthday! Looking back at every laugh, late-night talk, and ridiculous adventure we have shared, I am endlessly grateful to have you in my life. You bring warmth, chaos, and unmistakable sparkle into every room you walk into, and watching you grow into the brilliant, kind, and unstoppable person you are today has been such a joy. May this year bring you bold new dreams, quiet mornings when you need them, and every bit of happiness you deserve. Thank you for always being unapologetically you.",
         "Now go eat an unreasonable amount of cake before anyone asks you to act your age."
       ],
-      signature: "With so much love, always.",
+      signature: "With so much love, always, Daddypie",
       replayCta: "replay party",
       shareCta: "share the love",
       shareText: "Celebrating Raadha turning 22 on 3rd December 2026!"

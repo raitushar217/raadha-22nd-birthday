@@ -20,7 +20,7 @@
     type="image/svg+xml"
     href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 6 L39 23 L58 24 L43 36 L48 55 L32 45 L16 55 L21 36 L6 24 L25 23 Z' fill='%23FFD66B'/%3E%3C/svg%3E"
   />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <!-- Skip link for keyboard accessibility -->
@@ -61,35 +61,34 @@
         <polygon points="1120,22 1160,17 1142,56" fill="#FFD66B" opacity="0.85"/>
       </svg>
     </div>
-
-    <!-- Easter Egg 1: Interactive Crescent Moon -->
-    <button
-      id="easter-moon"
-      class="easter-moon"
-      type="button"
-      aria-label="Tap the crescent moon for a secret birthday wish"
-      title="Tap the moon!"
-    >
-      <svg viewBox="0 0 90 90" width="72" height="72" aria-hidden="true">
-        <path d="M56 12 A34 34 0 1 0 78 66 A27 27 0 1 1 56 12 Z" fill="#FFD66B" stroke="#FFF3C4" stroke-width="2.5" stroke-linejoin="round"/>
-        <circle cx="42" cy="40" r="3" fill="#FF9F4A" opacity="0.5"/>
-        <circle cx="34" cy="54" r="2" fill="#FF9F4A" opacity="0.4"/>
-      </svg>
-    </button>
-
-    <!-- Easter Egg 2: Hidden Twinkling Star -->
-    <button
-      id="easter-star"
-      class="easter-star"
-      type="button"
-      aria-label="Tap the hidden golden star for a secret birthday wish"
-      title="A lucky star!"
-    >
-      <svg viewBox="0 0 48 48" width="32" height="32" aria-hidden="true">
-        <path d="M24 4 L29 17 L43 18 L32 27 L36 41 L24 33 L12 41 L16 27 L5 18 L19 17 Z" fill="#FFD66B" stroke="#FFF3C4" stroke-width="2"/>
-      </svg>
-    </button>
   </div>
+
+  <!-- Interactive Easter Eggs (outside sky-layer so they sit above stage-container) -->
+  <button
+    id="easter-moon"
+    class="easter-moon"
+    type="button"
+    aria-label="Tap the crescent moon for a secret birthday wish"
+    title="Tap the moon!"
+  >
+    <svg viewBox="0 0 90 90" width="72" height="72" aria-hidden="true">
+      <path d="M56 12 A34 34 0 1 0 78 66 A27 27 0 1 1 56 12 Z" fill="#FFD66B" stroke="#FFF3C4" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="42" cy="40" r="3" fill="#FF9F4A" opacity="0.5"/>
+      <circle cx="34" cy="54" r="2" fill="#FF9F4A" opacity="0.4"/>
+    </svg>
+  </button>
+
+  <button
+    id="easter-star"
+    class="easter-star"
+    type="button"
+    aria-label="Tap the hidden golden star for a secret birthday wish"
+    title="A lucky star!"
+  >
+    <svg viewBox="0 0 48 48" width="32" height="32" aria-hidden="true">
+      <path d="M24 4 L29 17 L43 18 L32 27 L36 41 L24 33 L12 41 L16 27 L5 18 L19 17 Z" fill="#FFD66B" stroke="#FFF3C4" stroke-width="2"/>
+    </svg>
+  </button>
 
   <!-- Continuous Drifting Polaroid Photos Layer -->
   <div id="photo-layer" class="photo-layer" aria-hidden="true"></div>
@@ -349,7 +348,7 @@
     <span id="wish-toast-text"></span>
   </div>
 
-  <script src="config.js"></script>
-  <script src="app.js"></script>
+  <script src="config.js?v=2"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
