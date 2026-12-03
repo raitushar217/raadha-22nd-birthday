@@ -105,10 +105,21 @@ body {
   overflow: hidden;
 }
 
-.sky-layer { z-index: 1; }
-.photo-layer { z-index: 2; }
-.doodles-layer { z-index: 3; }
-.fx-canvas { z-index: 15; }
+.sky-layer {
+  z-index: 1;
+}
+
+.photo-layer {
+  z-index: 2;
+}
+
+.doodles-layer {
+  z-index: 3;
+}
+
+.fx-canvas {
+  z-index: 15;
+}
 
 .starfield {
   position: absolute;
@@ -125,8 +136,15 @@ body {
 }
 
 @keyframes twinkle {
-  0% { opacity: 0.25; transform: scale(0.85); }
-  100% { opacity: 0.95; transform: scale(1.25); }
+  0% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+
+  100% {
+    opacity: 0.95;
+    transform: scale(1.25);
+  }
 }
 
 .cloud {
@@ -148,13 +166,23 @@ body {
 }
 
 @keyframes cloudDrift {
-  0% { transform: translateX(-12vw); }
-  100% { transform: translateX(118vw); }
+  0% {
+    transform: translateX(-12vw);
+  }
+
+  100% {
+    transform: translateX(118vw);
+  }
 }
 
 @keyframes cloudDriftReverse {
-  0% { transform: translateX(12vw); }
-  100% { transform: translateX(-118vw); }
+  0% {
+    transform: translateX(12vw);
+  }
+
+  100% {
+    transform: translateX(-118vw);
+  }
 }
 
 .bunting-bar {
@@ -213,8 +241,17 @@ body {
 }
 
 @keyframes starPulse {
-  0%, 100% { opacity: 0.45; transform: scale(0.95); }
-  50% { opacity: 0.9; transform: scale(1.08); }
+
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.95);
+  }
+
+  50% {
+    opacity: 0.9;
+    transform: scale(1.08);
+  }
 }
 
 /* Continuous Drifting Polaroid Photos */
@@ -257,16 +294,20 @@ body {
     opacity: 0;
     transform: translate3d(0, 28px, 0) rotate(var(--p-rot, -6deg)) scale(0.88);
   }
+
   18% {
     opacity: 0.48;
   }
+
   50% {
     opacity: 0.62;
     transform: translate3d(var(--p-dx, 14px), -22px, 0) rotate(calc(var(--p-rot, -6deg) * -0.7)) scale(1);
   }
+
   82% {
     opacity: 0.44;
   }
+
   100% {
     opacity: 0;
     transform: translate3d(0, -64px, 0) rotate(var(--p-rot, -6deg)) scale(0.9);
@@ -283,8 +324,13 @@ body {
 }
 
 @keyframes doodleBob {
-  0% { transform: translateY(0px) rotate(-6deg) scale(0.96); }
-  100% { transform: translateY(-16px) rotate(8deg) scale(1.06); }
+  0% {
+    transform: translateY(0px) rotate(-6deg) scale(0.96);
+  }
+
+  100% {
+    transform: translateY(-16px) rotate(8deg) scale(1.06);
+  }
 }
 
 /* ============================================================
@@ -401,8 +447,13 @@ body {
 }
 
 @keyframes arrowBob {
-  0% { transform: translate(0, 0); }
-  100% { transform: translate(3px, -4px); }
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(3px, -4px);
+  }
 }
 
 .hud-btn {
@@ -594,8 +645,15 @@ body {
 }
 
 @keyframes stageEnter {
-  from { opacity: 0; transform: translateY(14px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .stage-card {
@@ -662,8 +720,13 @@ body {
 }
 
 @keyframes balloonBob {
-  0% { transform: translateY(0px) rotate(-3deg); }
-  100% { transform: translateY(-14px) rotate(4deg); }
+  0% {
+    transform: translateY(0px) rotate(-3deg);
+  }
+
+  100% {
+    transform: translateY(-14px) rotate(4deg);
+  }
 }
 
 /* ============================================================
@@ -886,20 +949,47 @@ body {
 }
 
 @keyframes flameBlowOut {
-  0% { opacity: 1; transform: scale(1) skewX(0deg); }
-  40% { opacity: 0.9; transform: scale(0.85, 1.15) skewX(24deg) translateX(6px); }
-  100% { opacity: 0; transform: scale(0.15) skewX(35deg) translateX(12px); }
+  0% {
+    opacity: 1;
+    transform: scale(1) skewX(0deg);
+  }
+
+  40% {
+    opacity: 0.9;
+    transform: scale(0.85, 1.15) skewX(24deg) translateX(6px);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0.15) skewX(35deg) translateX(12px);
+  }
 }
 
 @keyframes smokeRise {
-  0% { opacity: 0; transform: translateY(8px) scale(0.6); }
-  25% { opacity: 0.75; transform: translateY(-6px) scale(1); }
-  100% { opacity: 0; transform: translateY(-34px) translateX(8px) scale(1.65); }
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.6);
+  }
+
+  25% {
+    opacity: 0.75;
+    transform: translateY(-6px) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-34px) translateX(8px) scale(1.65);
+  }
 }
 
 @keyframes flicker {
-  0% { transform: scale(1) rotate(-3deg); }
-  100% { transform: scale(1.08, 0.94) rotate(3deg); }
+  0% {
+    transform: scale(1) rotate(-3deg);
+  }
+
+  100% {
+    transform: scale(1.08, 0.94) rotate(3deg);
+  }
 }
 
 .candle-wick {
@@ -1204,10 +1294,32 @@ body {
     padding-top: calc(108px + var(--safe-top));
   }
 
-  /* Avoid mobile Chromium backdrop-filter compositing flicker over animated polaroids */
-  .stage-card {
+  /* Disable backdrop-filter on mobile (Mali GPU / Android Chrome) for 60fps compositing */
+  .stage-card,
+  .progress-dots,
+  .hud-btn,
+  .modal-backdrop {
     backdrop-filter: none;
-    background: rgba(30, 27, 75, 0.84);
+  }
+
+  .stage-card {
+    background: rgba(30, 27, 75, 0.88);
+  }
+
+  .progress-dots,
+  .hud-btn {
+    background: rgba(30, 27, 75, 0.92);
+  }
+
+  .modal-backdrop {
+    background: rgba(15, 13, 38, 0.92);
+  }
+
+  .progress-dot {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    min-height: 28px;
   }
 
   .easter-moon {
@@ -1237,6 +1349,8 @@ body {
   .polaroid {
     width: 112px;
     padding: 6px 6px 18px;
+    contain: layout style paint;
+    backface-visibility: hidden;
     will-change: opacity, transform;
     animation: polaroidFloatMobile var(--p-dur, 12s) ease-in-out var(--p-delay, 0s) infinite both;
   }
@@ -1251,16 +1365,20 @@ body {
     opacity: 0;
     transform: translate3d(0, 16px, 0) rotate(var(--p-rot, -5deg)) scale(0.92);
   }
+
   20% {
     opacity: 0.45;
   }
+
   50% {
     opacity: 0.55;
     transform: translate3d(var(--p-dx, 8px), -14px, 0) rotate(calc(var(--p-rot, -5deg) * -0.6)) scale(1);
   }
+
   80% {
     opacity: 0.45;
   }
+
   100% {
     opacity: 0;
     transform: translate3d(0, -32px, 0) rotate(var(--p-rot, -5deg)) scale(0.92);
@@ -1271,10 +1389,12 @@ body {
   .hud-btn-label {
     display: none;
   }
+
   .progress-dots {
     gap: 6px;
     padding: 5px 10px;
   }
+
   .progress-dot {
     width: 24px;
     height: 24px;
@@ -1285,6 +1405,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
@@ -1292,6 +1413,7 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+
   .polaroid {
     opacity: 0.22;
   }

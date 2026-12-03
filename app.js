@@ -149,11 +149,12 @@
       window.addEventListener("resize", () => this.resize());
 
       if (!REDUCED_MOTION) {
+        const isMobile = window.innerWidth < 768;
         const isLowEnd =
-          window.innerWidth < 768 ||
+          isMobile ||
           (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4) ||
           (navigator.deviceMemory && navigator.deviceMemory <= 4);
-        const count = isLowEnd ? 24 : 52;
+        const count = isMobile ? 18 : isLowEnd ? 24 : 52;
         for (let i = 0; i < count; i++) {
           this.sprinkles.push(this.makeSprinkle(true));
         }
@@ -162,7 +163,8 @@
     },
 
     resize() {
-      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const isMobile = window.innerWidth < 768;
+      const dpr = isMobile ? 1 : Math.min(window.devicePixelRatio || 1, 2);
       this.w = window.innerWidth;
       this.h = window.innerHeight;
       this.canvas.width = this.w * dpr;
@@ -202,7 +204,8 @@
     },
 
     addSparkle(x, y) {
-      if (REDUCED_MOTION || this.sparkles.length > 50) return;
+      const cap = window.innerWidth < 768 ? 20 : 50;
+      if (REDUCED_MOTION || this.sparkles.length > cap) return;
       this.sparkles.push({
         x: x + (Math.random() - 0.5) * 8,
         y: y + (Math.random() - 0.5) * 8,
